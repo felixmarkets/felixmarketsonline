@@ -38,22 +38,18 @@ export function Header() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-3">
-          <a
-            href="https://felixmarketsglobal.com/"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/iletisim"
             className="text-[13px] font-medium text-gray-500 hover:text-emerald transition-colors"
           >
-            Giriş Yap
-          </a>
-          <a
-            href="https://felixmarketsglobal.com/"
-            target="_blank"
-            rel="noopener noreferrer"
+            Destek
+          </Link>
+          <Link
+            href="/hizmetler"
             className="inline-flex items-center h-8 px-4 text-[13px] font-medium text-white bg-emerald hover:bg-emerald-dark rounded-md transition-colors"
           >
-            Hesap Aç
-          </a>
+            Piyasalar
+          </Link>
         </div>
 
         <button
@@ -77,22 +73,20 @@ export function Header() {
             </Link>
           ))}
           <div className="pt-3 flex gap-2">
-            <a
-              href="https://felixmarketsglobal.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/iletisim"
+              onClick={() => setOpen(false)}
               className="flex-1 text-center py-2 text-sm border border-emerald text-emerald rounded-md"
             >
-              Giriş Yap
-            </a>
-            <a
-              href="https://felixmarketsglobal.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+              Destek
+            </Link>
+            <Link
+              href="/hizmetler"
+              onClick={() => setOpen(false)}
               className="flex-1 text-center py-2 text-sm bg-emerald text-white rounded-md"
             >
-              Hesap Aç
-            </a>
+              Piyasalar
+            </Link>
           </div>
         </div>
       )}

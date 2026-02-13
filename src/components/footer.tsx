@@ -36,10 +36,10 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-gray-800 uppercase tracking-wider mb-3">İletişim</p>
-            <ul className="space-y-2 text-xs text-gray-400">
-              <li>support@felixmarkets.com</li>
-              <li>+61 272 418 913</li>
+            <p className="text-xs font-semibold text-gray-800 uppercase tracking-wider mb-3">Yardım</p>
+            <ul className="space-y-2">
+              <li><Link href="/iletisim" className="text-xs text-gray-400 hover:text-emerald transition-colors">Destek Merkezi</Link></li>
+              <li><Link href="/hizmetler" className="text-xs text-gray-400 hover:text-emerald transition-colors">Piyasalar</Link></li>
             </ul>
           </div>
         </div>

@@ -58,15 +58,13 @@ export default function Home() {
                 tek tıkla erişim. Felix Markets Online ile trading deneyiminizi yükseltin.
               </p>
               <div className="flex items-center gap-3 pt-2">
-                <a
-                  href="https://felixmarketsglobal.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/hizmetler"
                   className="inline-flex items-center h-10 px-5 text-sm font-medium text-white bg-emerald hover:bg-emerald-dark rounded-lg transition-colors"
                 >
                   Hemen Başla
                   <ArrowUpRight className="ml-1.5 h-4 w-4" />
-                </a>
+                </Link>
                 <Link
                   href="/hizmetler"
                   className="inline-flex items-center h-10 px-5 text-sm font-medium text-emerald-dark border border-emerald/30 hover:bg-emerald/5 rounded-lg transition-colors"
@@ -256,15 +254,13 @@ export default function Home() {
               ve güvenli altyapıyla trading deneyiminizi bir üst seviyeye taşıyın.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
-              <a
-                href="https://felixmarketsglobal.com/"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/hizmetler"
                 className="inline-flex items-center justify-center h-10 px-6 text-sm font-medium text-emerald bg-white hover:bg-gray-50 rounded-lg transition-colors"
               >
-                Ücretsiz Hesap Aç
+                Piyasaları Keşfet
                 <ArrowUpRight className="ml-1.5 h-4 w-4" />
-              </a>
+              </Link>
               <Link
                 href="/iletisim"
                 className="inline-flex items-center justify-center h-10 px-6 text-sm font-medium text-white border border-white/30 hover:bg-white/10 rounded-lg transition-colors"

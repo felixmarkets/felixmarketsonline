@@ -7,11 +7,11 @@ export const runtime = "edge";
 export const metadata: Metadata = {
   title: "Destek | Felix Markets Online İletişim",
   description:
-    "Felix Markets Online destek ekibiyle iletişime geçin. E-posta, telefon veya canlı destek ile 7/24 yardım alın.",
+    "Felix Markets Online destek merkezi. Canlı destek, online form ve 7/24 yardım hizmeti.",
   alternates: { canonical: "https://felixmarkets.online/iletisim" },
   openGraph: {
     title: "Destek | Felix Markets Online",
-    description: "7/24 destek ekibimizle iletişime geçin. E-posta ve telefon ile yardım.",
+    description: "7/24 destek ekibimizle iletişime geçin. Canlı destek ve online form.",
   },
 };
 
@@ -37,19 +37,19 @@ export default function IletisimPage() {
           <div className="grid md:grid-cols-3 gap-6 mb-16">
             {[
               {
-                title: "E-posta Desteği",
-                value: "support@felixmarkets.com",
-                desc: "Detaylı sorularınız için e-posta gönderin. Ortalama yanıt süresi 2 saat.",
+                title: "Canlı Destek",
+                value: "7/24 Aktif",
+                desc: "Platform üzerinden canlı destek ile anında yardım alın.",
               },
               {
-                title: "Telefon Desteği",
-                value: "+61 272 418 913",
-                desc: "Acil konular için telefon hattımızı arayın. Hafta içi 09:00-18:00 aktif.",
+                title: "Destek Talebi",
+                value: "Online Form",
+                desc: "Hesap işlemleri ve teknik konular için destek talebi oluşturun.",
               },
               {
-                title: "Ofis Adresi",
-                value: "Fomboni, Mwali – Comoros",
-                desc: "Kayıtlı ofis adresimiz. Yazışma için e-posta tercih edilir.",
+                title: "Çalışma Saatleri",
+                value: "Haftanın 7 Günü",
+                desc: "Destek ekibimiz hafta içi ve hafta sonu kesintisiz hizmet verir.",
               },
             ].map((c) => (
               <div key={c.title} className="border border-gray-100 rounded-xl p-6">

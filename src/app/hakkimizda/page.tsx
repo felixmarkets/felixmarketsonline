@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 
 export const runtime = "edge";
 
@@ -114,19 +113,17 @@ export default function HakkimizdaPage() {
             Felix Markets Online ile canlı piyasalarda güvenle işlem yapmaya başlayın.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href="https://felixmarketsglobal.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center h-10 px-5 text-sm font-medium text-white bg-emerald hover:bg-emerald-dark rounded-lg transition-colors"
-            >
-              Hesap Aç <ArrowUpRight className="ml-1.5 h-4 w-4" />
-            </a>
             <Link
               href="/hizmetler"
-              className="inline-flex items-center justify-center h-10 px-5 text-sm font-medium text-emerald border border-emerald/30 hover:bg-emerald/5 rounded-lg transition-colors"
+              className="inline-flex items-center justify-center h-10 px-5 text-sm font-medium text-white bg-emerald hover:bg-emerald-dark rounded-lg transition-colors"
             >
               Piyasaları İncele
+            </Link>
+            <Link
+              href="/iletisim"
+              className="inline-flex items-center justify-center h-10 px-5 text-sm font-medium text-emerald border border-emerald/30 hover:bg-emerald/5 rounded-lg transition-colors"
+            >
+              Destek Al
             </Link>
           </div>
           <p className="text-[10px] text-gray-300 mt-8 max-w-lg mx-auto leading-relaxed">
